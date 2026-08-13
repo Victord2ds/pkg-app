@@ -1,0 +1,26 @@
+{
+  "name": "pkg-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "4.1.2",
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Victord2ds/pkg-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Victord2ds/pkg-app/issues"
+  },
+  "homepage": "https://github.com/Victord2ds/pkg-app#readme"
+}
